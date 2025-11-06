@@ -2,29 +2,29 @@
   {
     "title": "Work",
     "timeframes": {
-      "daily": { "current": 5, "previous": 7 },
-      "weekly": { "current": 32, "previous": 36 }
+      "daily": { "current": 0, "previous": 0 },
+      "weekly": { "current": 0, "previous": 0 }
     }
   },
   {
     "title": "Play",
     "timeframes": {
-      "daily": { "current": 1, "previous": 2 },
-      "weekly": { "current": 10, "previous": 8 }
+      "daily": { "current": 10, "previous": 5},
+      "weekly": { "current": 35, "previous": 48 }
     }
   },
   {
     "title": "Study",
     "timeframes": {
-      "daily": { "current": 0, "previous": 1 },
-      "weekly": { "current": 4, "previous": 7 }
+      "daily": { "current": 3, "previous": 3 },
+      "weekly": { "current": 16, "previous": 20 }
     }
   },
   {
     "title": "Exercise",
     "timeframes": {
-      "daily": { "current": 1, "previous": 1 },
-      "weekly": { "current": 4, "previous": 5 }
+      "daily": { "current": 3, "previous": 2 },
+      "weekly": { "current": 14, "previous": 12 }
     }
   },
   {
@@ -42,3 +42,4 @@
     }
   }
 ]
+
