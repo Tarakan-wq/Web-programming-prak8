@@ -1,0 +1,161 @@
+/* === BASIC === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Rubik', sans-serif;
+  background-color: #0f1424;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* === CONTAINER === */
+.container {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 1.5rem;
+  width: 1000px;
+  max-width: 90%;
+}
+
+/* === PROFILE === */
+.profile {
+  background-color: #1c1f4a;
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.profile-top {
+  background-color: #5847eb;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  border: 3px solid white;
+  border-radius: 50%;
+}
+
+.user-info p {
+  color: #bdc1ff;
+  font-size: 0.9rem;
+}
+
+.user-info h1 {
+  font-size: 1.4rem;
+  line-height: 1.2;
+  margin-top: 5px;
+}
+
+.time-options {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.time-options button {
+  background: none;
+  border: none;
+  color: #7078c9;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.time-options button.active,
+.time-options button:hover {
+  color: white;
+}
+
+/* === CARDS === */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  color: white;
+}
+
+.card-bg {
+  height: 40px;
+}
+
+.card-content {
+  background-color: #1c1f4a;
+  border-radius: 15px;
+  padding: 1.5rem;
+  margin-top: -10px;
+  transition: background-color 0.3s;
+}
+
+.card-content:hover {
+  background-color: #33397a;
+  cursor: pointer;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card h2 {
+  font-size: 1.1rem;
+}
+
+.card .hours {
+  font-size: 2.5rem;
+  margin: 1rem 0 0.3rem;
+}
+
+.card .previous {
+  color: #bdc1ff;
+  font-size: 0.9rem;
+}
+
+/* === COLORS === */
+.card[data-title="Work"] .card-bg { background-color: hsl(15, 100%, 70%); }
+.card[data-title="Play"] .card-bg { background-color: hsl(195, 74%, 62%); }
+.card[data-title="Study"] .card-bg { background-color: hsl(348, 100%, 68%); }
+.card[data-title="Exercise"] .card-bg { background-color: hsl(145, 58%, 55%); }
+.card[data-title="Social"] .card-bg { background-color: hsl(264, 64%, 52%); }
+.card[data-title="Self Care"] .card-bg { background-color: hsl(43, 84%, 65%); }
+
+/* === RESPONSIVE === */
+@media (max-width: 700px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+  .profile {
+    flex-direction: row;
+    align-items: center;
+  }
+  .profile-top {
+    flex-direction: row;
+    border-radius: 15px;
+  }
+  .time-options {
+    flex-direction: row;
+  }
+}

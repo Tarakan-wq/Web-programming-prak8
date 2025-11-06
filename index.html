@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Time Tracking Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Profile card -->
+    <div class="profile">
+      <div class="profile-top">
+        <img src="assets\image.jpg" alt="avatar" class="avatar">
+        <div class="user-info">
+          <p>Report for</p>
+          <h1>Taras Starodubets</h1>
+        </div>
+      </div>
+      <div class="time-options">
+        <button data-period="daily" class="active">Daily</button>
+        <button data-period="weekly">Weekly</button>
+      </div>
+    </div>
+
+    <!-- Cards container -->
+    <div id="cards" class="cards"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
